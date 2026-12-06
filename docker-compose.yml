@@ -1,0 +1,23 @@
+version: '3.8'
+
+services:
+  store:
+    build: ./store
+    ports:
+      - "8001:8000"
+
+  analyze:
+    build: ./analyze
+    ports:
+      - "8002:8000"
+
+  gateway:
+    build: ./gateway
+    ports:
+      - "8080:8000"
+    environment:
+      - STORE_URL=http://store:8000
+      - ANALYZE_URL=http://analyze:8000
+    depends_on:
+      - store
+      - analyze
