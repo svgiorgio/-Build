@@ -49,4 +49,4 @@ docker compose up --build
 
 ИИ использовался как вспомогательный инструмент для генерации шаблонов Dockerfile и boilerplate-кода FastAPI. Архитектура сервисов, логика маршрутизации в Gateway и алгоритм эвристики спроектированы самостоятельно. 
 
-![response 200](images/response.png)
+![response 200](images/response_200.png)
